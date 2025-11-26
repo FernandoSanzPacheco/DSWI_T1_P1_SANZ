@@ -1,0 +1,6 @@
+@DSW_T1_P1_SANZ_HostAddress = http://localhost:5193
+
+GET {{DSW_T1_P1_SANZ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
